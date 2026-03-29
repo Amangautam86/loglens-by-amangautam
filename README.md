@@ -1,4 +1,5 @@
 # LogLens - Log Anomaly Detector
+🌐 Live Demo: https://loglens-by-amangautam.onrender.com/
 
 [![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.28+-red.svg)](https://streamlit.io/)
